@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>给小狗的一封道歉信</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;min-height:100vh;display:flex;align-items:center;
+justify-content:center;padding:24px;
+background:radial-gradient(circle at top,#49202d,#21131a 45%,#0d0b0e);
+font-family:"Microsoft YaHei",sans-serif;color:#f3e9eb
+}
+main{
+width:100%;max-width:550px;padding:38px 28px;
+border:1px solid #71404d;border-radius:20px;
+background:#191117;box-shadow:0 20px 70px #0009
+}
+.top{text-align:center;color:#c58b99;letter-spacing:5px;font-size:11px}
+h1{text-align:center;font-weight:400;letter-spacing:8px;margin:22px 0 10px}
+.sub{text-align:center;color:#bbaab0;font-size:13px}
+hr{border:0;height:1px;background:#71404d;margin:30px 0}
+.content{font-size:16px;line-height:2.2;white-space:pre-line}
+.sign{text-align:right;color:#d5a7b1;margin-top:25px}
+button{
+width:100%;padding:16px;margin-top:30px;
+background:#633044;color:white;border:1px solid #a76678;
+border-radius:10px;font-size:15px
+}
+#reply{text-align:center;color:#d9aab5;font-size:13px}
+footer{text-align:center;color:#76656c;font-size:10px;margin-top:25px}
+</style>
+</head>
+<body>
+<main>
+<div class="top">A FORMAL APOLOGY</div>
+<h1>道歉信</h1>
+<div class="sub">请认真读完这封信</div>
+<hr>
+<div class="content">小狗，刚刚是哥哥做错了!
+自罚一巴掌，你回复我就扇？
+但是我对小狗更加了解一点了，在我这的形象更加清晰!
+希望哥哥以后可以更舒适的方式好好调教你。</div>
+<div class="sign">—— 哥哥</div>
+<button id="accept">我接受你的道歉</button>
+<p id="reply"></p>
+<footer>PLEASE READ WITH CARE</footer>
+</main>
+<script>
+document.getElementById("accept").onclick=function(){
+document.getElementById("reply").innerText="收到，谢谢小狗愿意听哥哥好好说。";
+this.innerText="已接受";
+this.disabled=true;
+};
+</script>
+</body>
+</html>
